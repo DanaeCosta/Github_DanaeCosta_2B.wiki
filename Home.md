@@ -2,4 +2,4 @@
 
 ### HANZO
 
-![Hanzo](https://www.nag.co.za/wp-content/uploads/2017/11/hanzo-heroes-of-the-storm-870x489.png)
+[![Hanzo](https://static.playoverwatch.com/media/artwork/hanzo-concept.jpg)] (https://playoverwatch.com/es-es/heroes/hanzo/)
